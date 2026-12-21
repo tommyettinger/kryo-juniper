@@ -5,11 +5,11 @@ Kryo 5.x support for classes from [juniper](https://github.com/tommyettinger/jun
 
 Use JitPack.io as your repository (which gdx-liftoff projects already can do) and depend on:
 ```
-implementation "com.github.tommyettinger:kryo-juniper:0.11.0.3"
+implementation "com.github.tommyettinger:kryo-juniper:0.11.1.3"
 ```
 
-This depends on Kryo 5.7.1 and juniper 0.11.0 .
-The juniper dependency transitively pulls in digital 0.10.3 .
+This depends on Kryo 5.7.1 and juniper 0.11.1 .
+The juniper dependency transitively pulls in digital 0.10.4 .
 
 ## Usage
 
